@@ -13,12 +13,8 @@
     <link rel="stylesheet" href="styles/style.css" />
   </head>
   <body>
-    <div class="bg-video-wrap">
-      <video autoplay muted loop playsinline poster="" aria-hidden="true">
-        <source src="./assets/sky.mp4" type="video/mp4" />
-      </video>
-      <div class="bg-overlay"></div>
-    </div>
+    <canvas class="sky-canvas" aria-hidden="true"></canvas>
+    <button class="celestial-toggle" type="button" aria-label="Switch to night mode"></button>
 
     <!-- MAIN PAGE -->
     <div class="page">
@@ -69,7 +65,7 @@
               href="./assets/aboubaker-idhamide-en.pdf"
               target="_blank"
               rel="noopener"
-              >Résumé</a
+              >CV</a
             >
             <a
               class="profile-btn"
@@ -110,5 +106,6 @@
 
       <footer class="footer">&copy; 2026 Aboubaker Id Hamide</footer>
     </div>
+    <script src="./scripts/sky.js" defer></script>
   </body>
 </html>
